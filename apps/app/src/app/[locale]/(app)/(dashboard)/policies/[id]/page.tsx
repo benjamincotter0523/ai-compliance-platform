@@ -1,5 +1,4 @@
 import { auth } from "@/auth";
-import { Editor } from "@/components/editor";
 import { PolicyOverview } from "@/components/policies/policy-overview";
 import { db } from "@bubba/db";
 import { unstable_cache } from "next/cache";
@@ -30,7 +29,7 @@ export default async function PolicyPage({ params }: PageProps) {
   const users = await getUsers(session.user.organizationId);
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="space-y-4">
       <PolicyOverview policy={policy} />
     </div>
   );
