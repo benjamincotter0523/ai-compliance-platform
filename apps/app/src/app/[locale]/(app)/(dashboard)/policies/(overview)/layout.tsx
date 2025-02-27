@@ -11,7 +11,10 @@ export default async function Layout({
   return (
     <div className="max-w-[1200px] m-auto">
       <SecondaryMenu
-        items={[{ path: "/policies", label: t("policies.title") }]}
+        items={[
+          { path: "/policies", label: t("policies.dashboard.title") },
+          { path: "/policies/all", label: t("policies.dashboard.all") },
+        ]}
       />
 
       <main className="mt-8">{children}</main>
