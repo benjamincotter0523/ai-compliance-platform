@@ -3,9 +3,8 @@ import { getI18n } from "@/locales/server";
 import type { Metadata } from "next";
 import { setStaticParamsLocale } from "next-international/server";
 import { redirect } from "next/navigation";
-import { PolicyDetails } from "./components/PolicyDetails";
 
-export default async function PolicyDetailsPage({
+export default async function PolicyDetails({
   params,
 }: {
   params: Promise<{ locale: string; policyId: string }>;
@@ -20,7 +19,7 @@ export default async function PolicyDetailsPage({
     redirect("/");
   }
 
-  return <PolicyDetails policyId={policyId} />;
+  return <>Hi</>;
 }
 
 export async function generateMetadata({
