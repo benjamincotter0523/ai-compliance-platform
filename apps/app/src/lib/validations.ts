@@ -7,7 +7,7 @@ import {
 } from "nuqs/server";
 import * as z from "zod";
 import { getFiltersStateParser, getSortingStateParser } from "@/lib/parsers";
-import { Departments, Frequency, Policy, PolicyStatus } from "@bubba/db/types";
+import { Policy, PolicyStatus } from "@bubba/db/types";
 
 export const searchParamsCache = createSearchParamsCache({
 	page: parseAsInteger.withDefault(1),
@@ -27,8 +27,6 @@ export const searchParamsCache = createSearchParamsCache({
 export const createPolicySchema = z.object({
 	name: z.string(),
 	status: z.nativeEnum(PolicyStatus),
-	frequency: z.nativeEnum(Frequency),
-	department: z.nativeEnum(Departments),
 });
 
 export type GetPolicySchema = Awaited<
