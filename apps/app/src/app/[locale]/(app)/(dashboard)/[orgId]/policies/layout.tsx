@@ -1,6 +1,5 @@
 import { getI18n } from "@/locales/server";
 import { SecondaryMenu } from "@comp/ui/secondary-menu";
-import { Separator } from "@comp/ui/separator";
 
 interface LayoutProps {
 	children: React.ReactNode;
@@ -12,7 +11,7 @@ export default async function Layout({ children, params }: LayoutProps) {
 	const { orgId } = await params;
 
 	return (
-		<div className="max-w-[1200px] m-auto flex flex-col gap-4">
+		<div className="max-w-[1200px] m-auto flex flex-col gap-6">
 			<SecondaryMenu
 				items={[
 					{
@@ -22,6 +21,7 @@ export default async function Layout({ children, params }: LayoutProps) {
 					{
 						path: `/${orgId}/policies/all`,
 						label: t("policies.dashboard.all"),
+						activeOverrideIdPrefix: "pol_",
 					},
 				]}
 			/>
