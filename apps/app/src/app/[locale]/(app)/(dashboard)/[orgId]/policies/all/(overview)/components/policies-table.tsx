@@ -26,7 +26,6 @@ export function PoliciesTable({ promises }: PoliciesTableProps) {
     columns,
     pageCount,
     initialState: {
-      sorting: [{ id: "createdAt", desc: true }],
       columnPinning: { right: ["actions"] },
     },
     getRowId: (originalRow) => originalRow.id,
