@@ -61,7 +61,6 @@
         "@browserbasehq/sdk": "^2.5.0",
         "@calcom/atoms": "^1.0.102-framer",
         "@calcom/embed-react": "^1.5.3",
-        "@comp/data": "workspace:*",
         "@comp/db": "workspace:*",
         "@comp/notifications": "workspace:*",
         "@date-fns/tz": "^1.2.0",
@@ -328,15 +327,6 @@
       "dependencies": {
         "posthog-js": "^1.215.3",
         "posthog-node": "^4.4.1",
-      },
-    },
-    "packages/data": {
-      "name": "@comp/data",
-      "version": "1.0.0",
-      "devDependencies": {
-        "@comp/db": "workspace:*",
-        "tsup": "^8.4.0",
-        "typescript": "^5.8.3",
       },
     },
     "packages/db": {
@@ -778,8 +768,6 @@
     "@comp/analytics": ["@comp/analytics@workspace:packages/analytics"],
 
     "@comp/app": ["@comp/app@workspace:apps/app"],
-
-    "@comp/data": ["@comp/data@workspace:packages/data"],
 
     "@comp/db": ["@comp/db@workspace:packages/db"],
 
