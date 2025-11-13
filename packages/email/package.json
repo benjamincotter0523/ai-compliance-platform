@@ -9,7 +9,7 @@
     "@trycompai/ui": "workspace:*",
     "@trycompai/utils": "workspace:*",
     "date-fns": "^4.1.0",
-    "next": "^15.4.6",
+    "next": "^16.0.3",
     "react-email": "^4.0.15",
     "resend": "^4.4.1",
     "responsive-react-email": "^0.0.5"
